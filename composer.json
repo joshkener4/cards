@@ -1,0 +1,6 @@
+{
+    "name": "10885781/cards",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
